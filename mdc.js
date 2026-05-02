@@ -5,5 +5,6 @@ function mdc(a, b) {
         b = resto;
     }
     return a;
-    }
-    console.log(mdc(48, 18)); // resultado: 6
+}
+
+module.exports = mdc;
