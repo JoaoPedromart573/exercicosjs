@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/JoaoPedromart573/exercicosjs#readme",
   "devDependencies": {
+    "cypress": "^15.15.0",
     "jest": "^30.3.0"
   }
-  
 }
