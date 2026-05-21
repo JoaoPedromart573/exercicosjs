@@ -8,4 +8,4 @@ function encontrarIndices(array) {
     };
 }
 
-console.log(encontrarIndices([10, 5, 8, 20, 2]));
+module.exports = encontrarIndices;

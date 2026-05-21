@@ -2,7 +2,7 @@ function somaMultiplos() {
   let soma = 0;
 
   for (let i = 0; i < 1000; i++) {
-    if (i % 5 === 0 || i % 7 === 0) {
+    if (i % 3 === 0 || i % 5 === 0) {
       soma += i;
     }
   }
@@ -10,4 +10,4 @@ function somaMultiplos() {
   return soma;
 }
 
-console.log(somaMultiplos());
+module.exports = somaMultiplos;
